@@ -12,8 +12,8 @@ Then decreasing sizes according to the needs. Better to stop after h3 because it
 Then the next most important part of the HTML content is p paragraphs. It is the <p>Content</p> Inside the tags content is written.\
 Then we have List items as well.\
 Usually The list items are like two types either ordered list or unordered list. Depending on that we can write it and as the name suggests.\
-list items <ol><li></li></ol>
-list items <ul><li></li></ul>
+list items <ol><li></li></ol> \
+list items <ul><li></li></ul> \
 As shown above we write whether it is an ordered list or an unoredered list tags and then each item should be written in a list element.\
 Now there are these elemnts when you write a paragraph or the content we have <strong> html element which makes the content bold.\
 We have em as well this makes the content in italic\
